@@ -1,0 +1,152 @@
+/* Global styling */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #9b5de5, #bfa2db, #e0bbe4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+/* App container */
+.todo-container {
+  width: 100%;
+  max-width: 600px;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.todo-container h1 {
+  text-align: center;
+  font-size: 2.2rem;
+  color: #5e3c8a;
+  margin-bottom: 1.5rem;
+}
+
+/* Input and add button */
+.todo-input-container {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.todo-input-container input {
+  flex: 1;
+  padding: 0.8rem 1rem;
+  border: 2px solid #d6b5f2;
+  border-radius: 10px;
+  outline: none;
+  font-size: 1rem;
+}
+
+.todo-input-container input:focus {
+  border-color: #9b5de5;
+}
+
+.todo-input-container button {
+  background: #9b5de5;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 0 1.2rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out;
+}
+
+.todo-input-container button:hover {
+  background: #8148c0;
+}
+
+/* Filter buttons */
+.filter-buttons {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 0.8rem;
+}
+
+.filter-buttons button {
+  flex: 1;
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 8px;
+  background: #f3e8ff;
+  color: #5e3c8a;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.filter-buttons button.active {
+  background: #9b5de5;
+  color: white;
+}
+
+.filter-buttons button:hover {
+  background: #c7a8f2;
+  color: #fff;
+}
+
+/* Todo list items */
+.todo-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  background: #faf7ff;
+  padding: 0.8rem 1rem;
+  border-radius: 10px;
+  transition: background 0.2s;
+}
+
+.todo-item:hover {
+  background: #f0e4ff;
+}
+
+.todo-text {
+  flex: 1;
+  font-size: 1rem;
+  color: #333;
+}
+
+.todo-text.completed {
+  text-decoration: line-through;
+  color: #aaa;
+}
+
+/* Buttons inside todo */
+.todo-item button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #d9534f;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.todo-item:hover button {
+  opacity: 1;
+}
+
+.todo-status {
+  margin-right: 1rem;
+  cursor: pointer;
+  color: #9b5de5;
+}
+
+/* Footer */
+.todo-footer {
+  margin-top: 1rem;
+  text-align: center;
+  font-size: 0.95rem;
+  color: #555;
+}
+
